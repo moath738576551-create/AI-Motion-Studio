@@ -41,7 +41,7 @@ const Bottle: React.FC<{ frame: number }> = ({ frame }) => {
 
 const Scene: React.FC<StudioScene & { fps: number; index: number; overlap: number; last: boolean }> = ({ title, description, duration, fps, index, overlap, last }) => {
   const frame = useCurrentFrame();
-  const total = duration * fps;
+  const total = duration * fps + (last ? 0 : overlap);
   const fade = Math.min(overlap, 18, Math.floor(total / 3));
   const opacity = interpolate(frame, [0, fade, total-fade, total], [0,1,1,last ? 1 : 0], { extrapolateLeft:"clamp", extrapolateRight:"clamp" });
   const intro = Math.min(24, Math.floor(total / 4));
