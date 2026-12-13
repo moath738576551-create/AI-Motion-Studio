@@ -17,9 +17,10 @@ export type StudioProjectProps = {
 export const DEFAULT_PROJECT: StudioProjectProps = {
   settings: { ratio: "9:16", fps: 30, resolution: 1080 },
   scenes: [
-    { id: "scene-01", title: "قوة الفخامة", description: "حضور استثنائي يترك أثراً لا يُنسى", duration: 5 },
-    { id: "scene-02", title: "تفاصيل تصنع الفرق", description: "جودة وأناقة في كل تفصيل", duration: 10 },
-    { id: "scene-03", title: "كن مختلفاً", description: "اختر التميز واجعل لحظتك استثنائية", duration: 5 },
+    { id: "scene-01", title: "ما هو الذكاء الاصطناعي؟", description: "تقنية تتعلم من البيانات لاكتشاف الأنماط", duration: 5 },
+    { id: "scene-02", title: "من البيانات إلى المعرفة", description: "تحليل • تدريب • تعرّف على الأنماط", duration: 5 },
+    { id: "scene-03", title: "نتائج تحتاج إلى تحقق", description: "راجع المعلومات ولا تعتمد على الإجابة دون تدقيق", duration: 5 },
+    { id: "scene-04", title: "استخدمه بوعي", description: "الذكاء الاصطناعي أداة تساعدك على التفكير", duration: 5 },
   ],
 };
 
