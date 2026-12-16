@@ -1,6 +1,6 @@
 {
-  "project": "AI Motion Studio - إعلان شامبو TRICHUP",
-  "version": 2,
+  "project": "AI Motion Studio - شرح الذكاء الاصطناعي",
+  "version": 3,
   "settings": {
     "ratio": "9:16",
     "fps": 30,
@@ -8,21 +8,27 @@
   },
   "scenes": [
     {
-      "id": "trichup-01",
-      "title": "TRICHUP... عناية تبدأ من الجذور",
-      "description": "شامبو تريشوب العشبي، عناية لشعرك في كل غسلة.",
+      "id": "ai-01",
+      "title": "كيف يفكر الذكاء الاصطناعي؟",
+      "description": "رحلة مبسطة لفهم التقنية التي تغيّر عالمنا.",
       "duration": 5
     },
     {
-      "id": "trichup-02",
-      "title": "قوة الأعشاب لشعرك",
-      "description": "تركيبة عشبية مع بلسم، لتنظيف الشعر والعناية به.",
+      "id": "ai-02",
+      "title": "يتعلم من البيانات",
+      "description": "يحلل كميات كبيرة من الأمثلة والمعلومات.",
       "duration": 5
     },
     {
-      "id": "trichup-03",
-      "title": "اختاري عناية تليق بشعرك",
-      "description": "TRICHUP Herbal Shampoo | 400 ml",
+      "id": "ai-03",
+      "title": "يكتشف الأنماط",
+      "description": "يربط المعلومات ليستنتج نتائج وتوقعات.",
+      "duration": 5
+    },
+    {
+      "id": "ai-04",
+      "title": "الإنسان يقود التقنية",
+      "description": "راجع النتائج واستخدم الذكاء الاصطناعي بوعي.",
       "duration": 5
     }
   ]
